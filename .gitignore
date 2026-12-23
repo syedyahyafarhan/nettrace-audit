@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+captures/*.pcap
+captures/*.pcapng
+!captures/sample.pcapng
