@@ -1,4 +1,4 @@
-Hello, this is another quick project of mine in Data Analytics, I am a big endorser of project-based learning and thus, I am making a project to help me to learn the fundamentals of this field.
+Hello, this is another quick project of mine in Data Analytics, I am a big endorser of project-based learning and thus, I am making a project to help me to learn the fundamentals of this field!
 
 # nettrace-audit
 
