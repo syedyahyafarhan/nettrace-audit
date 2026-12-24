@@ -1,0 +1,7 @@
+[
+  { "direction": "in", "proto": "tcp", "port": 22, "source": "0.0.0.0/0", "action": "allow" },
+  { "direction": "in", "proto": "tcp", "port": 445, "source": "0.0.0.0/0", "action": "allow" },
+  { "direction": "in", "proto": "tcp", "port": 3389, "source": "10.0.0.0/8", "action": "allow" },
+  { "direction": "in", "proto": "tcp", "port": 443, "source": "0.0.0.0/0", "action": "allow" },
+  { "direction": "out", "proto": "udp", "port": 53, "source": "local", "action": "allow" }
+]
